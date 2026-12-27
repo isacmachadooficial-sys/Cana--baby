@@ -1,0 +1,10 @@
+CANAÃ BABY - site de demonstração (CIAZ STUDIO)
+
+1. Extraia o ZIP e abra index.html no computador (com internet).
+2. Para testar no celular, publique a pasta inteira (ex.: app.netlify.com/drop).
+3. Teste das fotos: acrescente #teste ao final do endereço e recarregue.
+4. Trocar fotos: coloque o arquivo em midia/ e edite midia/fotos.js.
+5. WhatsApp, Instagram, vídeo, depoimentos e fotos da loja: config.js.
+
+Confirmar com a loja antes de publicar: WhatsApp, preços, pagamentos,
+parcelamento, entrega e autorização de fotos e depoimentos.
